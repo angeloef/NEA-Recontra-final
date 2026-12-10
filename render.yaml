@@ -55,10 +55,10 @@ services:
         destination: /anuncios/
       - type: redirect
         source: /casos
-        destination: /trabajos/
+        destination: /#trabajos
       - type: redirect
         source: /casos/
-        destination: /trabajos/
+        destination: /#trabajos
       # Canonizan las URL sin barra final.
       - type: redirect
         source: /marca
@@ -74,7 +74,10 @@ services:
         destination: /anuncios/
       - type: redirect
         source: /trabajos
-        destination: /trabajos/
+        destination: /#trabajos
+      - type: redirect
+        source: /trabajos/
+        destination: /#trabajos
       - type: redirect
         source: /nosotros
         destination: /nosotros/

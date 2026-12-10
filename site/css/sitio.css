@@ -729,10 +729,6 @@ h1, h2, h3 {
 .cierre :focus-visible { outline-color: var(--color-blanco); }
 .cierre .boton--lima:hover { background: var(--color-negro); border-color: var(--color-negro); color: var(--color-blanco); }
 
-/* ---------- Trabajos ---------- */
-.nota { max-width: 60ch; padding: var(--space-2) 0 var(--space-2) var(--space-5); border-left: 2px solid var(--color-negro); font-size: var(--fs-1); line-height: 1.45; }
-.caso__hecho { max-width: 36ch; color: var(--t2); line-height: 1.45; }
-
 /* ---------- Texto largo: legales ---------- */
 .legal { display: grid; gap: var(--space-7); }
 .legal__fecha { font-size: var(--fs-m1); color: var(--gris-tinta); }
@@ -752,13 +748,12 @@ h1, h2, h3 {
 
 /* ---------- Ajustes de páginas ---------- */
 .sec--pegada { padding-top: 0; }
-.trabajos--pagina { padding-top: 0; }
 .cap__ver { margin-top: var(--space-5); color: var(--color-lima); }
 .cap__ver:hover { color: var(--color-blanco); }
 .sec--negra .paso { border-top-color: var(--color-blanco); }
 .sec--negra .paso p { color: var(--gris); }
 
-/* ---------- v2: capacidades en lista y trabajos en breve ---------- */
+/* ---------- v2: capacidades en lista ---------- */
 .capacidades { display: grid; gap: var(--space-6); }
 .capacidades .sec__titulo { margin-bottom: 0; }
 .capacidades__lista { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--color-negro); }
@@ -769,13 +764,5 @@ h1, h2, h3 {
 }
 @media (min-width: 700px) { .capacidades__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); } }
 @media (min-width: 1000px) { .capacidades { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--space-8); align-items: start; } }
-.trabajos-breves { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--filete); }
-.trabajo-breve { display: grid; gap: 0.3rem; padding: var(--space-5) 0; border-bottom: 1px solid var(--filete); transition: color 0.2s; }
-.trabajo-breve__nombre { font-family: var(--font-display); font-weight: var(--peso-medio); font-size: clamp(var(--fs-3), 3.6vw, var(--fs-6)); letter-spacing: -0.035em; line-height: 1; }
-.trabajo-breve__linea { color: var(--gris); font-size: var(--fs-m1); }
-.trabajo-breve:hover .trabajo-breve__nombre { color: var(--color-lima); }
-@media (min-width: 900px) { .trabajos-breves { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-6); } }
-.trabajos-breves__nota { margin-top: var(--space-6); color: var(--gris); }
-.enlace--claro { color: var(--color-lima); }
 .contacto--pagina { padding-top: clamp(2.5rem, 6vw, 6rem); }
 .contacto--pagina .contacto__titular { font-size: clamp(2.6rem, 5.4vw, 5.5rem); max-width: 12ch; }

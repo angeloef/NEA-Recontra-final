@@ -93,6 +93,30 @@ services:
       - type: redirect
         source: /agenda
         destination: /agenda/
+      - type: redirect
+        source: /muestras
+        destination: /muestras/
+      - type: redirect
+        source: /muestras/salud
+        destination: /muestras/salud/
+      - type: redirect
+        source: /muestras/salud/cirugia-plastica
+        destination: /muestras/salud/cirugia-plastica/
+      - type: redirect
+        source: /muestras/salud/odontologia
+        destination: /muestras/salud/odontologia/
+      - type: redirect
+        source: /muestras/salud/medicina-estetica
+        destination: /muestras/salud/medicina-estetica/
+      - type: redirect
+        source: /muestras/salud/oftalmologia
+        destination: /muestras/salud/oftalmologia/
+      - type: redirect
+        source: /muestras/salud/dermatologia
+        destination: /muestras/salud/dermatologia/
+      - type: redirect
+        source: /muestras/salud/clinica-medica
+        destination: /muestras/salud/clinica-medica/
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -111,6 +135,10 @@ services:
         value: camera=(), microphone=(), geolocation=(), interest-cohort=()
       # La agenda es personal (link con ?t=): fuera de los buscadores.
       - path: /agenda/*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      # Las muestras se ven solo con la direccion: fuera de los buscadores.
+      - path: /muestras/*
         name: X-Robots-Tag
         value: noindex, nofollow
       # Fuentes e imagenes con nombre fijo: cache de una semana.

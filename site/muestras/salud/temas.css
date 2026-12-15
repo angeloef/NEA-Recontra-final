@@ -1,0 +1,86 @@
+/* Letra y color de cada especialidad */
+
+@font-face { font-family: "Newsreader"; src: url(fuentes/newsreader.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Noto Serif Display"; src: url(fuentes/notoserifdisplay.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url(fuentes/sourceserif4.woff2) format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Libre Caslon Display"; src: url(fuentes/librecaslondisplay.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url(fuentes/hanken.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url(fuentes/albert.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url(fuentes/librefranklin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Commissioner"; src: url(fuentes/commissioner.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter Tight"; src: url(fuentes/intertight-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter Tight"; src: url(fuentes/intertight-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Switzer"; src: url(fuentes/switzer-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Switzer"; src: url(fuentes/switzer-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
+/* Azul del suéter y gris de la pared */
+.dermatologia {
+  --display: "Newsreader", Georgia, serif; --sans: "Hanken Grotesk", system-ui, sans-serif; --peso: 300; --tracking: -.035em; --radio: 999px;
+  --tinta: #1b2638; --suave: #4d586a; --suelo: #f3f4f5; --claro: #e4e8ec; --linea: #c6ccd4;
+  --hondo: #1d2a42; --sobre: #f3f4f5; --sobre-s: #b9c4d6; --acento: #a9c1e0;
+  --plano: #cbd8e6; --plano-t: #1b2638;
+  --vivo: #cbd8e6; --vivo-t: #1b2638; --vivo-l: #8296ae;
+  --boton: #1d2a42; --boton-t: #ffffff; --boton-h: #33476b; --boton-o: #cbd8e6; --boton-ot: #1b2638;
+  --velo: linear-gradient(90deg, #efece873, #efece800 44%); --portada: #d5d1cc; --portada-t: #1b2638; --portada-b: #f3f4f5; --nav: #1b2638;
+  --papel: #dde3ea; --calle: #ffffff; --mapa-v: #c3d3c9; --pin: #1d2a42;
+}
+
+/* Ciruela de la cortina y malva de la pared */
+.medicina-estetica {
+  --display: "Noto Serif Display", Georgia, serif; --sans: "Albert Sans", system-ui, sans-serif; --peso: 300; --tracking: -.03em; --radio: 2px;
+  --tinta: #2e1729; --suave: #67525f; --suelo: #f6f3f5; --claro: #e6dce2; --linea: #d3c5cd;
+  --hondo: #3d1c36; --sobre: #f6eef3; --sobre-s: #cdb3c3; --acento: #e7b9d0;
+  --plano: #dccdd6; --plano-t: #2e1729;
+  --vivo: #dccdd6; --vivo-t: #2e1729; --vivo-l: #a3879a;
+  --boton: #f2d3e1; --boton-t: #2e1729; --boton-h: #ffffff;
+  --portada: #4a2342; --portada-t: #f4e3ec; --portada-b: #3d1c36; --nav: #f4e3ec;
+  --papel: #e9dfe5; --calle: #ffffff; --mapa-v: #d2d9c9; --pin: #7a2f67;
+}
+
+/* Grafito del saco y gris del fondo */
+.cirugia-plastica {
+  --display: "Libre Caslon Display", Georgia, serif; --sans: "Inter Tight", system-ui, sans-serif; --peso: 400; --tracking: -.025em; --radio: 0px;
+  --tinta: #151617; --suave: #55585a; --suelo: #f1f1f0; --claro: #dcdddc; --linea: #c4c6c6;
+  --hondo: #1b1c1e; --sobre: #f1f1f0; --sobre-s: #a9adaf; --acento: #a9bac4;
+  --plano: #101112; --plano-t: #f1f1f0;
+  --vivo: #c9cccd; --vivo-t: #151617; --vivo-l: #7f8587;
+  --boton: #151617; --boton-t: #ffffff; --boton-h: #3b3e41; --boton-o: #f1f1f0; --boton-ot: #151617;
+  --portada: #c6c8c8; --portada-t: #151617; --portada-b: #f1f1f0; --nav: #151617;
+  --papel: #e6e7e6; --calle: #ffffff; --mapa-v: #cdd4cd; --pin: #151617;
+}
+
+/* Verde del ambo y menta del babero */
+.odontologia {
+  --display: "Switzer", system-ui, sans-serif; --sans: "Switzer", system-ui, sans-serif; --peso: 500; --tracking: -.045em; --radio: 14px;
+  --tinta: #0d3630; --suave: #41625c; --suelo: #f5faf7; --claro: #dcebe4; --linea: #bcd3ca;
+  --hondo: #0f4d45; --sobre: #effaf5; --sobre-s: #a9d0c4; --acento: #a6efd0;
+  --plano: #a6e8cb; --plano-t: #0d3630;
+  --vivo: #dcf3e8; --vivo-t: #0d3630; --vivo-l: #7cae9f;
+  --boton: #0f4d45; --boton-t: #ffffff; --boton-h: #17695e; --boton-o: #a6e8cb; --boton-ot: #0d3630;
+  --portada: #bdebd5; --portada-t: #0f4d45; --cruce: #ffffff; --nav: #0d3630;
+  --papel: #e3f1ea; --calle: #ffffff; --mapa-v: #b7e0c8; --pin: #0f4d45;
+}
+
+/* Azul de la pared y ámbar del iris */
+.oftalmologia {
+  --display: "Commissioner", system-ui, sans-serif; --sans: "Commissioner", system-ui, sans-serif; --peso: 250; --tracking: -.04em; --radio: 999px;
+  --tinta: #10233b; --suave: #4a5d74; --suelo: #f2f6fa; --claro: #dbe6f0; --linea: #bccbda;
+  --hondo: #15304f; --sobre: #eef5fc; --sobre-s: #a9c0d8; --acento: #f0b968;
+  --plano: #0c1c31; --plano-t: #e6eff8;
+  --vivo: #bfd6ec; --vivo-t: #10233b; --vivo-l: #7794b0;
+  --boton: #f0b257; --boton-t: #10233b; --boton-h: #ffcb80;
+  --velo: linear-gradient(#0c1c31cc, #0c1c3100 19%); --portada: #0e2238; --portada-t: #eef5fc; --nav: #eef5fc;
+  --papel: #dfe9f3; --calle: #ffffff; --mapa-v: #c5dccb; --pin: #15304f;
+}
+
+/* Azul pizarra de la pared y amarillo claro */
+.clinica-medica {
+  --display: "Source Serif 4", Georgia, serif; --sans: "Libre Franklin", system-ui, sans-serif; --peso: 300; --tracking: -.035em; --radio: 8px;
+  --tinta: #1f2c35; --suave: #52616b; --suelo: #f4f6f6; --claro: #dfe5e7; --linea: #c3cdd1;
+  --hondo: #2c3f4b; --sobre: #f1f5f6; --sobre-s: #b4c4cc; --acento: #f3dc8c;
+  --plano: #f3dc8c; --plano-t: #1f2c35;
+  --vivo: #cfdade; --vivo-t: #1f2c35; --vivo-l: #84979f;
+  --boton: #f3dc8c; --boton-t: #1f2c35; --boton-h: #fff0b5;
+  --velo: linear-gradient(#22323cb3, #22323c00 18%), linear-gradient(90deg, #22323c73, #22323c00 46%); --portada: #5f717b; --portada-t: #ffffff; --portada-b: #2c3f4b; --nav: #ffffff;
+  --papel: #e4eaec; --calle: #ffffff; --mapa-v: #cddccb; --pin: #2c3f4b;
+}

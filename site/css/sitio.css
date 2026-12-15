@@ -658,9 +658,12 @@ h1, h2, h3 {
 .form__nota .enlace { font-weight: var(--peso-regular); }
 
 /* ---------- Encabezado de página ---------- */
-.pag { padding-block: clamp(2.5rem, 6vw, 6rem) clamp(3rem, 7vw, 7rem); }
+.pag { padding-block: var(--space-5) clamp(3rem, 7vw, 7rem); }
 .pag__grilla { display: grid; gap: var(--space-7); align-items: end; }
 .pag__miga { font-size: var(--fs-m1); color: var(--gris-tinta); margin-bottom: var(--space-5); }
+/* "Inicio / …" va siempre a la misma altura, debajo del logo; el título sigue alineado con la imagen. */
+.pag__grilla > div:has(> .pag__miga) { align-self: stretch; display: flex; flex-direction: column; align-items: flex-start; }
+.pag__grilla .pag__miga + .pag__titular { margin-top: auto; }
 .pag__miga a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
 .pag__titular { font-size: clamp(2.6rem, min(7vw, 14svh), 7rem); letter-spacing: -0.045em; line-height: 0.95; margin-left: -0.04em; max-width: 13ch; }
 .pag__bajada { margin-top: var(--space-5); max-width: 44ch; font-size: var(--fs-1); line-height: 1.4; text-wrap: pretty; }
@@ -764,5 +767,6 @@ h1, h2, h3 {
 }
 @media (min-width: 700px) { .capacidades__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); } }
 @media (min-width: 1000px) { .capacidades { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--space-8); align-items: start; } }
-.contacto--pagina { padding-top: clamp(2.5rem, 6vw, 6rem); }
+.contacto--pagina { padding-top: var(--space-5); }
+.contacto--pagina .contacto__lado { top: calc(var(--alto-cab) + var(--space-5)); }
 .contacto--pagina .contacto__titular { font-size: clamp(2.6rem, 5.4vw, 5.5rem); max-width: 12ch; }

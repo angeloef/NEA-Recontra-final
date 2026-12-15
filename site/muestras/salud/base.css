@@ -174,10 +174,9 @@ strong { font-weight: 500; }
 
   .portada--pared .portada__foto::after, .portada--ojo .portada__foto::after { content: ""; position: absolute; inset: 0; background: var(--velo, none); }
 
-  .portada--hombro .portada__titulo { position: absolute; z-index: -1; left: var(--lado); top: 13vh; font-size: min(14.4vw, 27vh); line-height: .95; }
-  .portada--hombro .portada__titulo span + span { padding-left: 1.05em; }
-  .portada--hombro .portada__foto { position: absolute; right: 7vw; bottom: 0; height: 90%; z-index: -1; }
-  .portada--hombro .portada__img { width: auto; height: 100%; max-width: none; }
+  .portada--hombro .portada__titulo { position: absolute; z-index: -1; left: var(--lado); top: 14vh; font-size: min(13vw, 25vh); line-height: .95; }
+  .portada--hombro .portada__foto { position: absolute; right: -8vw; top: 8vh; width: min(max(60vw, 52vh), 112vh); z-index: -1; }
+  .portada--hombro .portada__img { width: 100%; height: auto; max-width: none; }
   .portada--hombro .portada__texto { position: absolute; left: var(--lado); bottom: 48px; display: grid; gap: 28px; max-width: 25rem; }
 
   .portada--cabeza .portada__titulo { position: absolute; z-index: -2; inset: 17vh 0 auto; display: grid; grid-template-columns: 1fr 1fr; column-gap: min(25vh, 15vw); left: -1.6vw; font-size: min(12.2vw, 29vh); line-height: 1; }
@@ -186,6 +185,9 @@ strong { font-weight: 500; }
   .portada--cabeza .portada__img { width: auto; height: 100%; max-width: none; }
   .portada--cabeza .portada__texto { position: absolute; inset: auto var(--lado) 48px; display: flex; justify-content: space-between; align-items: flex-end; }
   .portada--cabeza .portada__texto > * { max-width: 22rem; }
+
+  /* Tableta vertical: sin esto la figura queda al fondo de una portada vacía. */
+  @media (max-aspect-ratio: 1/1) { .portada--hombro { min-height: max(640px, 84vw); } }
 
   .portada--cruce { --izq: 50vw; --ancho: 50vw; }
   .portada--cruce .portada__foto { position: absolute; inset: 0 auto 0 var(--izq); width: var(--ancho); overflow: hidden; }
@@ -212,7 +214,7 @@ strong { font-weight: 500; }
   .portada--cabeza .portada__accion .boton { padding: 0 20px; }
 }
 @media (min-width: 900px) and (max-height: 819px) {
-  .portada--hombro .portada__titulo { top: 12vh; font-size: min(14.4vw, 23vh); }
+  .portada--hombro .portada__titulo { top: 12vh; font-size: min(13vw, 22vh); }
   .portada--hombro .portada__texto { bottom: 32px; gap: 14px; }
 }
 @media (min-width: 1920px) { html { font-size: .84vw; } }
@@ -229,7 +231,8 @@ strong { font-weight: 500; }
   .portada__foto { margin-top: 28px; }
   .portada__img { width: 100%; height: 108vw; max-height: 62svh; object-fit: cover; object-position: var(--foco-m, 80% 30%); }
   .portada--pared .portada__img, .portada--ojo .portada__img { height: 92vw; }
-  .portada--hombro .portada__foto, .portada--cabeza .portada__foto { margin-top: 0; padding: 0 8vw; }
+  .portada--cabeza .portada__foto { margin-top: 0; padding: 0 8vw; }
+  .portada--hombro .portada__foto { margin-top: 12px; }
   .portada--hombro .portada__img, .portada--cabeza .portada__img { object-fit: cover; object-position: 50% 0; height: 106vw; max-height: 60svh; }
   .portada--cabeza .portada__titulo { font-size: clamp(3.6rem, 21vw, 9rem); line-height: .9; }
   .portada--cruce .portada__titulo { font-size: 15.6vw; position: relative; z-index: 1; }

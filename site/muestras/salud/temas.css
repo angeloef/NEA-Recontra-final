@@ -25,16 +25,16 @@
   --papel: #dde3ea; --calle: #ffffff; --mapa-v: #c3d3c9; --pin: #1d2a42;
 }
 
-/* Ciruela de la cortina y malva de la pared */
+/* Rosa de la pared y cereza de la cortina */
 .medicina-estetica {
-  --display: "Noto Serif Display", Georgia, serif; --sans: "Albert Sans", system-ui, sans-serif; --peso: 300; --tracking: -.03em; --radio: 2px;
-  --tinta: #2e1729; --suave: #67525f; --suelo: #f6f3f5; --claro: #e6dce2; --linea: #d3c5cd;
-  --hondo: #3d1c36; --sobre: #f6eef3; --sobre-s: #cdb3c3; --acento: #e7b9d0;
-  --plano: #dccdd6; --plano-t: #2e1729;
-  --vivo: #dccdd6; --vivo-t: #2e1729; --vivo-l: #a3879a;
-  --boton: #f2d3e1; --boton-t: #2e1729; --boton-h: #ffffff;
-  --portada: #4a2342; --portada-t: #f4e3ec; --portada-b: #3d1c36; --nav: #f4e3ec;
-  --papel: #e9dfe5; --calle: #ffffff; --mapa-v: #d2d9c9; --pin: #7a2f67;
+  --display: "Noto Serif Display", Georgia, serif; --sans: "Albert Sans", system-ui, sans-serif; --peso: 350; --tracking: -.035em; --radio: 999px;
+  --tinta: #4a0d1c; --suave: #7a4b56; --suelo: #fff8f8; --claro: #fde6ea; --linea: #efc3cb;
+  --hondo: #a3122f; --sobre: #fff3f4; --sobre-s: #ffd5dc; --acento: #ffc2cd;
+  --plano: #f9c3cf; --plano-t: #8c0f28;
+  --vivo: #f9c3cf; --vivo-t: #5e0d1e; --vivo-l: #b8475f;
+  --boton: #a3122f; --boton-t: #ffffff; --boton-h: #c21c3d; --boton-o: #f9c3cf; --boton-ot: #5e0d1e;
+  --portada: #f9c3cf; --portada-t: #a3122f; --portada-b: #f9c3cf; --nav: #a3122f;
+  --papel: #fdeaed; --calle: #ffffff; --mapa-v: #cfe3cf; --pin: #a3122f;
 }
 
 /* Grafito del saco y gris del fondo */

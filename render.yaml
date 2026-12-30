@@ -94,6 +94,9 @@ services:
         source: /agenda
         destination: /agenda/
       - type: redirect
+        source: /propuesta-plan-v-turismo
+        destination: /propuesta-plan-v-turismo/
+      - type: redirect
         source: /muestras
         destination: /muestras/
       - type: redirect
@@ -139,6 +142,9 @@ services:
         value: noindex, nofollow
       # Las muestras se ven solo con la direccion: fuera de los buscadores.
       - path: /muestras/*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /propuesta-plan-v-turismo/*
         name: X-Robots-Tag
         value: noindex, nofollow
       # Fuentes e imagenes con nombre fijo: cache de una semana.
